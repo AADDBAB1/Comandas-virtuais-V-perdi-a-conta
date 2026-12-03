@@ -12,3 +12,7 @@ Atualmente o projeto conta com as funções de:
 -relatorios de vendas (não calcula oque foi pedido sem passar pelo sistema)
 
 -compatibilidade com impressoras de bubina termica
+
+-perfil de Adiministrador e usuario padrão
+
+Compatibilidades com windows 7 X86 até windows 11 X64 (Observação: Precisa ter no minimo o JAVA 7 e o JDK 7 instalados na maquina caso o contrario o aplicativo não ira iniciar)
