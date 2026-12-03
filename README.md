@@ -11,7 +11,7 @@ Atualmente o projeto conta com as funções de:
 
 -relatorios de vendas (não calcula oque foi pedido sem passar pelo sistema)
 
--compatibilidade com impressoras de bubina termica
+-compatibilidade com impressoras de bubina termica (precisa do driver compativel com a impressora instalado no computador caso o contrario a comanda não sera impressa)
 
 -perfil de Adiministrador e usuario padrão
 
